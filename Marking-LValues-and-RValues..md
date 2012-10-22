@@ -1,5 +1,19 @@
 These are the functions that we have modified to create SeeC mappings for LValue and RValue information. A list below a method shows the methods that it calls recursively (and are thus covered by the parent, if they are not called from another, non-modified location).
 
+## Metadata format:
+
+The metadata is stored on a global metadata named "seec.clang.map". Each operand of this metadata is an MDNode with the following form:
+
+Mapping = [Mapping Type, Statement Index, Mapped Value, Mapped Value]
+
+Mapping Type = "lvalsimple", "rvalscalar", or "rvalaggregate".
+
+Statement Index = integer index of the clang::Stmt in the ASTUnit.
+
+Mapped Value = ["argument", llvm::Function, Argument Number]
+          or = ["instruction", llvm::Function, Instruction Index]
+          or = ["value", llvm::Value]
+
 ## LValue:
 CodeGenFunction::EmitLValue
 
