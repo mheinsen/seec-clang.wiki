@@ -19,13 +19,8 @@ The metadata is stored on a global metadata named **"seec.clang.map"**. Each ope
 **Mapped llvm::Value** = [**"value"**, **llvm::Value**]  
 
 ## LValue:
-CodeGenFunction::EmitLValue
+* CodeGenFunction::EmitLValue
 
 ## RValue:
-CodeGenFunction::EmitAnyExpr
-* RValue::get(EmitScalarExpr())
-* RValue::getComplex(EmitComplexExpr())
-* EmitAggExpr().asRValue()
-
-CodeGenFunction::EmitLoadOfLValue
-* ...
+* CodeGenFunction::EmitAnyExpr
+* CGExprScalar.cpp: Value *Visit(Expr *E)
