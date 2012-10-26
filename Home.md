@@ -1,1 +1,3 @@
-Welcome to the seec-clang wiki!
+Welcome to the Seec-Clang wiki! SeeC-Clang adds additional information during the compilation process, which is used by the SeeC program.
+
+Part of this is [Marking LValues and RValues](Marking-LValues-and-RValues.)
