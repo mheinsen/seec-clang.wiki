@@ -4,7 +4,7 @@ These are the functions that we have modified to create SeeC mappings for LValue
 
 The metadata is stored on a global metadata named **"seec.clang.map"**. Each operand of this metadata is an MDNode with the following form:
 
-**Mapping** = [ **Mapping Type**, **Statement Index**, **Mapped Value**, **Mapped Value**]  
+**Mapping** = [ **Mapping Type**, **Statement Index**, **Mapped Value**, **Mapped Value** ]  
 
 **Mapping Type** = **"lvalsimple"**, **"rvalscalar"**, or **"rvalaggregate"**.  
 
@@ -12,11 +12,11 @@ The metadata is stored on a global metadata named **"seec.clang.map"**. Each ope
 
 **Mapped Value** = **Mapped llvm::Argument**, **Mapped llvm::Instruction**, or **Mapped llvm::Value**.  
 
-**Mapped llvm::Argument** = [ **"argument"**, **llvm::Function**, **Argument Number**]  
+**Mapped llvm::Argument** = [ **"argument"**, **llvm::Function**, **Argument Number** ]  
 
-**Mapped llvm::Instruction** = [ **"instruction"**, **llvm::Function**, **Instruction Index**]  
+**Mapped llvm::Instruction** = [ **"instruction"**, **llvm::Function**, **Instruction Index** ]  
 
-**Mapped llvm::Value** = [ **"value"**, **llvm::Value**]  
+**Mapped llvm::Value** = [ **"value"**, **llvm::Value** ]  
 
 ## LValue:
 * CodeGenFunction::EmitLValue
