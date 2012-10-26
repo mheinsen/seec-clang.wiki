@@ -4,9 +4,13 @@ These are the functions that we have modified to create SeeC mappings for LValue
 
 The metadata is stored on a global metadata named **"seec.clang.map"**. Each operand of this metadata is an MDNode with the following form:
 
-**Mapping** = [ **Mapping Type**, **Statement Index**, **Mapped Value**, **Mapped Value** ]  
+**Mapping** = [ **Mapping Type**, **Statement Identifier**, **Mapped Value**, **Mapped Value** ]  
 
 **Mapping Type** = **"lvalsimple"**, **"rvalscalar"**, or **"rvalaggregate"**.  
+
+**Statement Identifier** = [ **File Identifier**, **Statement Index** ]
+
+**File Identifier** = [ **File Name**, **Directory Name** ]
 
 **Statement Index** = Integer index of the clang::Stmt in the ASTUnit.  
 
