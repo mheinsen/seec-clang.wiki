@@ -1,3 +1,1 @@
-The version of LLVM that we currently build with is:
-* GIT commit ef99356dfebb96f6f90efb912c2877214bad060e
-* SVN r182628
+The version of LLVM that we currently build with is release 3.4.
